@@ -5,5 +5,9 @@ working on spinner prev color algorithm
 Testing spinner prev color counter alrgorithm
 prev color counter algorithm tested(succeed)
 
+
 14_02_2020
+
+using encoder on spinner motor
+Integrating prev color algorithm with encoderized motor movement
 
