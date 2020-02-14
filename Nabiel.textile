@@ -12,5 +12,6 @@ prev color counter algorithm tested(succeed)
 setting up spinner motor
 Working on Integrating prev color algorithm with spinner motor movement
 Merging Shooter centring code to the main program
+working on autonomous program
 
 
