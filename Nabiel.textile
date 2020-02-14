@@ -10,5 +10,7 @@ prev color counter algorithm tested(succeed)
 14_02_2020
 
 setting up spinner motor
-Integrating prev color algorithm with spinner motor movement
+Working on Integrating prev color algorithm with spinner motor movement
+Merging Shooter centring code to the main program
+
 
