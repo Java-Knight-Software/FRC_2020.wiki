@@ -4,3 +4,6 @@ Export robot code from vs code
 working on spinner prev color algorithm
 Testing spinner prev color counter alrgorithm
 prev color counter algorithm tested(succeed)
+
+14_02_2020
+
