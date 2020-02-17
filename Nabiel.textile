@@ -3,15 +3,20 @@
 Export robot code from vs code 
 working on spinner prev color algorithm
 Testing spinner prev color counter alrgorithm
-prev color counter algorithm tested(succeed)
+Prev color counter algorithm tested(succeed)
 
 .
 
 14_02_2020
 
-setting up spinner motor
+Setting up spinner motor
 Working on Integrating prev color algorithm with spinner motor movement
 Merging Shooter centring code to the main program
-working on autonomous code
+Working on autonomous code
 
+.
 
+17_02_2020
+
+Finishing autonomous code
+Working on motorized prev color algorithm
