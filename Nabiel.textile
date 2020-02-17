@@ -19,4 +19,4 @@ Working on autonomous code
 17_02_2020
 
 Finishing autonomous code
-Working on motorized prev color algorithm
+Working on motorized spinner prev color algorithm
