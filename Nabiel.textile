@@ -3,7 +3,6 @@
 Export robot code from vs code 
 working on spinner prev color algorithm
 Testing spinner prev color counter alrgorithm
-Prev color counter algorithm tested(succeed)
 
 .
 
@@ -18,11 +17,31 @@ Working on autonomous code
 
 17_02_2020
 
-Finishing autonomous code
+Working on autonomous code
 Working on motorized spinner prev color algorithm
+
+.
+
+24_02_2020
+
+Working on dual Shooting Mode(pass&shoot)
+Working on dual controller access
+
+.
+
+25_02_2020
+
+Testing Dual Shooting Mode(pass&shoot)
+Testing Shooter and Turret
+Get RPM and poweroutoutput data
+
+note: 65% = 7meter.
 
 .
 
 26_02_2020
 
+Working on turret Aim Assist
 Testing turret Aim Assist
+
+Note: Shooter height changed(testing needed)
